@@ -1,5 +1,7 @@
 {
   "fehler": 0,
-  "gesehen": [],
+  "gesehen": [
+    "a1e7c903e9875517"
+  ],
   "strukturwarnung": false
 }
